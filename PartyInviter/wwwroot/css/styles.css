@@ -1,0 +1,169 @@
+﻿/* =========================
+   GLOBAL STYLES
+========================= */
+* {
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+/* =========================
+   CARD
+========================= */
+.card {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 25px 45px rgba(0,0,0,0.2);
+    animation: slideFade 0.8s ease;
+}
+
+@keyframes slideFade {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =========================
+   HEADINGS
+========================= */
+h3, h4 {
+    text-align: center;
+    color: #333;
+}
+
+h4 {
+    margin-bottom: 20px;
+    font-weight: 500;
+}
+
+/* =========================
+   FORM
+========================= */
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 6px;
+    display: block;
+    color: #555;
+}
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    transition: all 0.3s;
+}
+
+    input:focus, select:focus {
+        outline: none;
+        border-color: #667eea;
+        box-shadow: 0 0 0 3px rgba(102,126,234,0.25);
+    }
+
+/* =========================
+   BUTTON
+========================= */
+button, .btn {
+    width: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    border: none;
+    color: white;
+    padding: 12px;
+    border-radius: 25px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    display: inline-block;
+}
+
+    button:hover, .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    }
+
+/* =========================
+   VALIDATION
+========================= */
+.field-validation-error,
+span[data-valmsg-for] {
+    color: #e74c3c;
+    font-size: 13px;
+}
+
+.input-validation-error {
+    border-color: #e74c3c;
+    background-color: #fdecea;
+}
+
+.validation-summary-errors {
+    background: #fdecea;
+    color: #e74c3c;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+}
+
+/* =========================
+   THANK YOU
+========================= */
+.thank-you {
+    text-align: center;
+}
+
+/* =========================
+   FOOTER
+========================= */
+.footer {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #eee;
+    text-align: center;
+    animation: fadeIn 1.2s ease;
+}
+
+    .footer span {
+        font-weight: 600;
+        color: #fff;
+    }
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 480px) {
+    .card {
+        margin: 15px;
+        padding: 22px;
+    }
+}

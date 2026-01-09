@@ -1,0 +1,22 @@
+﻿@model PartyInviter.Models.GuestResponse
+@{
+    Layout = null;
+}
+<link rel="stylesheet" href="~/css/styles.css" />
+
+<div class="card thank-you">
+    <h3>Thank You, @Model?.Name! 🎊</h3>
+
+    @if (Model?.WillAttend == true)
+    {
+        <p>We’re excited to have you with us! Breakfast is ready 🍽️</p>
+    }
+    else
+    {
+        <p>Sorry you can’t make it, but thanks for informing us 💙</p>
+    }
+</div>
+
+<div class="footer">
+    © 2025 <span>Avadhut Upadhye</span>. All rights reserved.
+</div>
