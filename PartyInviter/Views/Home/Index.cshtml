@@ -1,12 +1,15 @@
 ﻿@{
-    Layout = null;
+    ViewData["Title"] = "Home";
 }
-<link rel="stylesheet" href="~/css/styles.css" />
+
+<link rel="stylesheet" href="~/css/styles.css" runat= "server" />
 
 <div class="card">
     <h3>🎉 Party Invitation</h3>
     <h4>You are cordially invited!</h4>
     <a class="btn" asp-action="RsvpForm">RSVP Now</a>
+    <a class="btn" asp-action="Summary">View Participation</a>
+
 </div>
 
 <div class="footer">

@@ -1,4 +1,4 @@
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using PartyInviter.Models;
 
 namespace PartyInviter.Controllers
@@ -25,6 +25,12 @@ namespace PartyInviter.Controllers
                 return View("Thanks", guestResponse);
             }
             return View();
+        }
+
+        // ✅ NEW ACTION
+        public IActionResult Summary()
+        {
+            return View(Repository.Responses);
         }
     }
 }

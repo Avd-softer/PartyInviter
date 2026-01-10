@@ -1,13 +1,26 @@
-﻿using PartyInviter.Models;
+﻿using System.Collections.Generic;
+using System.Linq;
 
-public class Repository
+namespace PartyInviter.Models
 {
-    private static List<GuestResponse> responses = new();
-
-    public static IEnumerable<GuestResponse> Responses => responses;
-
-    public static void AddResponse(GuestResponse response)
+    public class Repository
     {
-        responses.Add(response);
+        private static readonly List<GuestResponse> responses = new();
+
+        public static IEnumerable<GuestResponse> Responses => responses;
+
+        public static void AddResponse(GuestResponse response)
+        {
+            responses.Add(response);
+        }
+
+        // ✅ NEW METHODS
+        public static int TotalCount => responses.Count;
+
+        public static int AttendingCount =>
+            responses.Count(r => r.WillAttend == true);
+
+        public static int NotAttendingCount =>
+            responses.Count(r => r.WillAttend == false);
     }
 }

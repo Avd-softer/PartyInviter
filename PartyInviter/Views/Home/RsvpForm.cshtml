@@ -1,15 +1,13 @@
 ﻿@model PartyInviter.Models.GuestResponse
-@{
-    Layout = null;
-}
-<link rel="stylesheet" href="~/css/styles.css" />
+
+<link rel="stylesheet" href="~/css/styles.css" runat="server" />
 
 <div class="card">
     <h3>Guest RSVP</h3>
     <h4>Please confirm your presence</h4>
 
     <form asp-action="RsvpForm" method="post">
-        <div asp-validation-summary="All"></div>
+        <div asp-validation-summary="All" class="validation-summary-errors"></div>
 
         <div>
             <label asp-for="Name"></label>

@@ -106,8 +106,7 @@ button, .btn {
 /* =========================
    VALIDATION
 ========================= */
-.field-validation-error,
-span[data-valmsg-for] {
+.field-validation-error {
     color: #e74c3c;
     font-size: 13px;
 }
@@ -126,13 +125,6 @@ span[data-valmsg-for] {
 }
 
 /* =========================
-   THANK YOU
-========================= */
-.thank-you {
-    text-align: center;
-}
-
-/* =========================
    FOOTER
 ========================= */
 .footer {
@@ -140,23 +132,12 @@ span[data-valmsg-for] {
     font-size: 13px;
     color: #eee;
     text-align: center;
-    animation: fadeIn 1.2s ease;
 }
 
     .footer span {
         font-weight: 600;
         color: #fff;
     }
-
-@keyframes fadeIn {
-    from {
-        opacity: 0;
-    }
-
-    to {
-        opacity: 1;
-    }
-}
 
 /* =========================
    RESPONSIVE

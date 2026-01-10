@@ -1,0 +1,31 @@
+﻿@model IEnumerable<PartyInviter.Models.GuestResponse>
+
+<link rel="stylesheet" href="~/css/styles.css" runat="server"/>
+
+<div class="page">
+    <div class="card">
+        <h3>📊 RSVP Summary</h3>
+
+        <p><strong>Total Responses:</strong> @PartyInviter.Models.Repository.TotalCount</p>
+        <p><strong>Attending:</strong> @PartyInviter.Models.Repository.AttendingCount 🎉</p>
+        <p><strong>Not Attending:</strong> @PartyInviter.Models.Repository.NotAttendingCount 😔</p>
+
+        <hr />
+
+        <h4>Guest List</h4>
+
+        <ul>
+            @foreach (var r in Model)
+            {
+                <li>
+                    <strong>@r.Name</strong> –
+                    @(r.WillAttend == true ? "Attending" : "Not Attending")
+                </li>
+            }
+        </ul>
+    </div>
+
+    <div class="footer">
+        © 2025 <span>Avadhut Upadhye</span>. All rights reserved.
+    </div>
+</div>

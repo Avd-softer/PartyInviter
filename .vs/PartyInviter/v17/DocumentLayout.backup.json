@@ -3,6 +3,46 @@
   "WorkspaceRootPath": "D:\\MCASEM2\\AWT\\PartyInviter\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\rsvpform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\rsvpform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\models\\guestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\models\\guestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\summary.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\partyinviter.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
       "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\partyinviter.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
@@ -11,40 +51,8 @@
       "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\.gitignore||{3B902123-F8A7-4915-9F01-361F908088D0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\rsvpform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\rsvpform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\wwwroot\\css\\styles.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
       "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\models\\guestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\models\\guestresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\models\\repository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\thanks.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|d:\\mcasem2\\awt\\partyinviter\\partyinviter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{F6899E80-C295-4C81-B815-C69D8F115486}|PartyInviter\\PartyInviter.csproj|solutionrelative:partyinviter\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     }
   ],
   "DocumentGroupContainers": [
@@ -54,11 +62,156 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 8,
+          "SelectedChildIndex": 4,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "PartyInviter\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "PartyInviter\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-10T07:10:12.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "PartyInviter\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "PartyInviter\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-10T07:00:27.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "styles.css",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\wwwroot\\css\\styles.css",
+              "RelativeDocumentMoniker": "PartyInviter\\wwwroot\\css\\styles.css",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\wwwroot\\css\\styles.css",
+              "RelativeToolTip": "PartyInviter\\wwwroot\\css\\styles.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-01-08T12:22:39.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Thanks.cshtml",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Thanks.cshtml",
+              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\Thanks.cshtml",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Thanks.cshtml",
+              "RelativeToolTip": "PartyInviter\\Views\\Home\\Thanks.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T08:07:12.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RsvpForm.cshtml",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\RsvpForm.cshtml",
+              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\RsvpForm.cshtml",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\RsvpForm.cshtml",
+              "RelativeToolTip": "PartyInviter\\Views\\Home\\RsvpForm.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAACcAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T07:49:29.587Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Repository.cs",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\Repository.cs",
+              "RelativeDocumentMoniker": "PartyInviter\\Models\\Repository.cs",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\Repository.cs",
+              "RelativeToolTip": "PartyInviter\\Models\\Repository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T07:36:23.806Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "PartyInviter\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-16T07:08:57.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "GuestResponse.cs",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\GuestResponse.cs",
+              "RelativeDocumentMoniker": "PartyInviter\\Models\\GuestResponse.cs",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\GuestResponse.cs",
+              "RelativeToolTip": "PartyInviter\\Models\\GuestResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T07:24:11.343Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Summary.cshtml",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Summary.cshtml",
+              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\Summary.cshtml",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Summary.cshtml",
+              "RelativeToolTip": "PartyInviter\\Views\\Home\\Summary.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-10T07:13:17.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PartyInviter.csproj",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\PartyInviter.csproj",
+              "RelativeDocumentMoniker": "PartyInviter\\PartyInviter.csproj",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\PartyInviter.csproj",
+              "RelativeToolTip": "PartyInviter\\PartyInviter.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-04-16T07:11:46.405Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Program.cs",
+              "RelativeDocumentMoniker": "PartyInviter\\Program.cs",
+              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Program.cs",
+              "RelativeToolTip": "PartyInviter\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-16T08:14:58.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": ".gitignore",
               "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\.gitignore",
               "RelativeDocumentMoniker": "PartyInviter\\.gitignore",
@@ -66,110 +219,11 @@
               "RelativeToolTip": "PartyInviter\\.gitignore",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
-              "WhenOpened": "2026-01-09T09:37:19.546Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-09T09:37:19.546Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "styles.css",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\wwwroot\\css\\styles.css",
-              "RelativeDocumentMoniker": "PartyInviter\\wwwroot\\css\\styles.css",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\wwwroot\\css\\styles.css",
-              "RelativeToolTip": "PartyInviter\\wwwroot\\css\\styles.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJ4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2026-01-08T12:22:39.008Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Thanks.cshtml",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Thanks.cshtml",
-              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\Thanks.cshtml",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Thanks.cshtml",
-              "RelativeToolTip": "PartyInviter\\Views\\Home\\Thanks.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-04-16T08:07:12.838Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "RsvpForm.cshtml",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\RsvpForm.cshtml",
-              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\RsvpForm.cshtml",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\RsvpForm.cshtml",
-              "RelativeToolTip": "PartyInviter\\Views\\Home\\RsvpForm.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAApAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-04-16T07:49:29.587Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Repository.cs",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\Repository.cs",
-              "RelativeDocumentMoniker": "PartyInviter\\Models\\Repository.cs",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\Repository.cs",
-              "RelativeToolTip": "PartyInviter\\Models\\Repository.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-16T07:36:23.806Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "GuestResponse.cs",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\GuestResponse.cs",
-              "RelativeDocumentMoniker": "PartyInviter\\Models\\GuestResponse.cs",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Models\\GuestResponse.cs",
-              "RelativeToolTip": "PartyInviter\\Models\\GuestResponse.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAA4wBQAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-16T07:24:11.343Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "PartyInviter\\Views\\Home\\Index.cshtml",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "PartyInviter\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-04-16T07:08:57.055Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "PartyInviter\\Controllers\\HomeController.cs",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "PartyInviter\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAuwB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-16T07:07:31.547Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "PartyInviter.csproj",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\PartyInviter.csproj",
-              "RelativeDocumentMoniker": "PartyInviter\\PartyInviter.csproj",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\PartyInviter.csproj",
-              "RelativeToolTip": "PartyInviter\\PartyInviter.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2025-04-16T07:11:46.405Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 12,
               "Title": "_ViewImports.cshtml",
               "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Views\\_ViewImports.cshtml",
               "RelativeDocumentMoniker": "PartyInviter\\Views\\_ViewImports.cshtml",
@@ -178,22 +232,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
               "WhenOpened": "2026-01-08T12:32:13.89Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Program.cs",
-              "DocumentMoniker": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Program.cs",
-              "RelativeDocumentMoniker": "PartyInviter\\Program.cs",
-              "ToolTip": "D:\\MCASEM2\\AWT\\PartyInviter\\PartyInviter\\Program.cs",
-              "RelativeToolTip": "PartyInviter\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-04-16T08:14:58.518Z"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             }
           ]
         }
